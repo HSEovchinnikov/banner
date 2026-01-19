@@ -1,0 +1,11 @@
+{
+  "enabled": true,
+  "minSpins": 3,
+  "maxSpins": 8,
+  "afterZeroSpins": 15,
+  "outOfCrystalsBonus": 300,
+  "title": "Бонус от партнёра",
+  "subtitle": "Открой предложение и получи награду",
+  "linkUrl": "https://detaly.co.il/",
+  "imageUrl": "https://HSEovchinnikov.github.io/banner/banner.png"
+}
